@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "1u2e9MGMjweV5sxgIMne/EG/BPVih/YbW1+iPuxDZP4=",
+  "Source": "ApiProductosDocker",
+  "BasePath": "_content/ApiProductosDocker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
